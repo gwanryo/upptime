@@ -4,15 +4,15 @@
     "url": "https://jmm.kr",
     "icon": "https://icons.duckduckgo.com/ip3/jmm.kr.ico",
     "slug": "jmm-kr",
-    "status": "down",
-    "uptime": "98.59%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.20%",
-    "time": 937,
-    "timeDay": 1078,
-    "timeWeek": 942,
+    "status": "up",
+    "uptime": "98.57%",
+    "uptimeDay": "67.66%",
+    "uptimeWeek": "95.38%",
+    "uptimeMonth": "98.94%",
+    "uptimeYear": "99.11%",
+    "time": 938,
+    "timeDay": 1037,
+    "timeWeek": 949,
     "timeMonth": 996,
     "timeYear": 935,
     "dailyMinutesDown": {
@@ -22,7 +22,7 @@
       "2026-09-19": 1127,
       "2026-09-22": 569,
       "2026-09-21": 1440,
-      "2026-12-05": 0
+      "2026-12-05": 466
     }
   }
 ]
